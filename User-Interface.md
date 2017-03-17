@@ -7,6 +7,12 @@ interaction the player does.
 ## - Menu Screen
  This is the screen that is used when the game is paused, it will have 4 options. Continue, Start new game, exit to main menu and exit program.
 
+## - Options Screen
+ This screen allows the players to change certain effects of the game, there will be options such as. Adjusting sound effect volume, Adjusting Music Volume, Adjusting graphic quality, Changing the controls.
+
+## - Ship Placement Screen
+ This screen is where the players chooses where on the board that they will place their ship. they will have the option to choose different ships and then place them on the grid that is given, they will also be able to rotate the ships and a button to randomise all the ships.
+
 
  
 
