@@ -16,4 +16,6 @@ interaction the player does.
 ## - Gameplay Screen
  This screen is where the player will actually play the game, the user will click on the open grid and it will indicate whether or not the the shot was succesfull and also mark where you have already shot. the screen will have the score, shots and hits on the side aswell as a small grid of where the enemy has attempted to shoot.
  
+## - Highscore Screen
+ This screen is where the player will be able to view how well he did incomparison to other players/himself. This screen will only have 2 buttons that the player can interact with. The Exit game button and Start new game button.
 
