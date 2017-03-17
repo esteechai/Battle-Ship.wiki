@@ -3,23 +3,18 @@
 ![MainMenu](https://www.roykorpel.nl/wp-content/uploads/2015/03/Battleship-10.jpg)
 
 ### Main Menu
- ___________________
+
 |    Start Game     |
 |   Leader-board    |
 |      Option       |
 |      Credit       |
-|_______Exit________|
+|       Exit        |
 
 ### Options
- ___________________
-
 |      Volume       |
-
 |    Score Reset    |
-
 |       Help        |
-
-|_______Back________|
+|       Back        |
 
 
 ### In-Game
