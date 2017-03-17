@@ -4,15 +4,10 @@
 
 ### Main Menu
  ___________________
-
 |    Start Game     |
-
 |   Leader-board    |
-
 |      Option       |
-
 |      Credit       |
-
 |_______Exit________|
 
 ### Options
