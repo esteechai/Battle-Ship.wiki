@@ -1,1 +1,9 @@
-Note who is in your team and the title of the game. 
+# BattleShip
+
+### Team Details
+Team Leader: Estee Chai Shao En
+Team Members: 
+*Alex Ingham
+*Brendon Joannides
+*Lanier Sabu anak Leonard Sabu
+*Royston Bout
