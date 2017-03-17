@@ -6,3 +6,5 @@ A game board, showing tracking grid and gameplay grid, with a sunk destroyer and
 
 Once a grid location is selected and announced by a player, the opponent must declare if the bombardment was a hit or miss, a hit being a grid location occupied by the opponent’s ship. When all of the sections of a given ship are “hit” the ship is sunk and removed from the game, when all of a player’s ships are sunk, they are defeated and the other player is declared the winner.
 Each player has a set amount of ships at the beginning of the game, with larger ships generally having more sections while smaller ships have less, Players have access to a Carrier, Dreadnaught, Submarine, Destroyer and Cruiser, each with unique shapes and lengths, with carriers being 5 pegs long and destroyers only having 2 pegs
+
+Variations of the traditional gameplay exist, including Japanese versions where ships can move, or "salvo" versions where players can choose multiple grid locations to bombard per round, depending on other factors like amount of ships still in play, etc. 
