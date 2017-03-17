@@ -13,6 +13,7 @@ interaction the player does.
 ## - Ship Placement Screen
  This screen is where the players chooses where on the board that they will place their ship. they will have the option to choose different ships and then place them on the grid that is given, they will also be able to rotate the ships and a button to randomise all the ships.
 
-
+## - Gameplay Screen
+ This screen is where the player will actually play the game, the user will click on the open grid and it will indicate whether or not the the shot was succesfull and also mark where you have already shot. the screen will have the score, shots and hits on the side aswell as a small grid of where the enemy has attempted to shoot.
  
 
