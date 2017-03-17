@@ -1,21 +1,31 @@
 ### Intro Screen
-[Image]
+[A Random Image as Loading Screen]
 ![MainMenu](https://www.roykorpel.nl/wp-content/uploads/2015/03/Battleship-10.jpg)
 
 ### Main Menu
  ___________________
+
 |    Start Game     |
+
 |   Leader-board    |
+
 |      Option       |
+
 |      Credit       |
+
 |_______Exit________|
 
 ### Options
  ___________________
+
 |      Volume       |
+
 |    Score Reset    |
+
 |       Help        |
+
 |_______Back________|
+
 
 ### In-Game
 1. Place the ships or randomly generate the positions of ships
