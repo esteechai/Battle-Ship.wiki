@@ -7,9 +7,9 @@ UtilityFunctions.vb
 
 * DrawCustomField() 
 
-'SwinGame.FillRectangle **Lin 101** 
+> 'SwinGame.FillRectangle **Lin 101** 
 
-'If small Then fill color **Line 121** 
+>  'If small Then fill color **Line 121** 
 
 
 
