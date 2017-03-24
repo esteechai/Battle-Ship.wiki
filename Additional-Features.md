@@ -5,3 +5,5 @@
 * Replay option during the game
 
 * Options control on sound volume
+
+* "Help or "How to" section on the main menu
