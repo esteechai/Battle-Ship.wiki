@@ -2,4 +2,4 @@
 
 * Multiplayer Mode
 
-* replay option during the game
+* Replay option during the game
