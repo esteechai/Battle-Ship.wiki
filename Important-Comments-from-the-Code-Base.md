@@ -14,4 +14,12 @@
 
 > 'Up down **Line 157**
 
+**GameController.vb**
+* StartGame()
+> 'AddHandler _human **Line 84**
+
+* EndGame()
+> 'RemoveHandler _human **Line 96**
+
+
 
