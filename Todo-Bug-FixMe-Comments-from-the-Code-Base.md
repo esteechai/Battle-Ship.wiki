@@ -1,11 +1,11 @@
-MenuController.vb
+**MenuController.vb**
 
 * DrawMainMenu()/DrawGameMenu()/DrawSettings() 
 > 'Clear the screen to black 'SwinGame.DrawText
 * DrawButtons() 
 > 'SwinGame.FillRectangle
 
-UtilityFunctions.vb
+**UtilityFunctions.vb**
 
 * DrawCustomField() 
 > 'SwinGame.FillRectangle **Line 101** 
