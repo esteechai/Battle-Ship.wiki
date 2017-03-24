@@ -3,3 +3,5 @@
 * Multiplayer Mode
 
 * Replay option during the game
+
+* Options control on sound volume
