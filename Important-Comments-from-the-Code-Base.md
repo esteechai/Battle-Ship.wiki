@@ -12,8 +12,6 @@
 
 > 'If small Then fill color **Line 121** 
 
-> 'Up down **Line 157**
-
 **GameController.vb**
 * StartGame()
 > 'AddHandler _human **Line 84**
