@@ -23,3 +23,10 @@ This file controls the actions and screen displayed to the player.
 
 ## HighScoreController
 This file is controlling the display and collection of the high score data.
+
+## MenuController.vb
+This file is handling all the drawing and user interactions from all the menus in the game.
+
+## UtilityFunctions.vb
+This file handles all the drawing and interactions with the mouse.
+
