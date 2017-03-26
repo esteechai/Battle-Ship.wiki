@@ -1,6 +1,6 @@
 # what the file is and what it does
 
-##AIOption.vb
+## AIOption.vb
 this file lists the different AI levels contained withing the game.
 
 ## AIPlayer.vb, AIMediumPlayer.vb, AIHardPlayer.vb
