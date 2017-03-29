@@ -12,33 +12,33 @@ DoAttack() procedure could be documented better.
 
 DrawDiscovery() procedure is not documented
 
-##EndingGameController
+## EndingGameController
 AttackComplete is not documented.
 
 HandleEndofGameInput is not documented.
 
-##GameController
+## GameController
 AttackCompleted is not documented.
 
 HandleUserInput is not documented.
 
 DrawScreen is not documented?
 
-##GameResources
+## GameResources
 LoadSounds is not documented.
 
 LoadResources is not documented.
 
 and everything below LoadResources is also not documented
 
-##HighScoreControllers
+## HighScoreControllers
 LoadScores is not documented.
 
 SaveScores is not documented.
 
 ReadHighScore is not documented.
 
-##Utility Functions
+## Utility Functions
 DrawCustomField could be docucmented better
 
 DrawBackground is not documented.
@@ -47,15 +47,15 @@ AddAnimation is not documented.
 
 and everything below is not documented
 
-##AIHardPlayer
+## AIHardPlayer
 
 MoveToTopOfStack is not documented?
 
 AddTarget is not documented?
 
-##AIMediumPlayer
+## AIMediumPlayer
 GenerateCoords is not documented.
 
-##SeaGrid
+## SeaGrid
 AddShip is not documented.
 
