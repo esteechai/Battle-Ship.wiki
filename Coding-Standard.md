@@ -1,0 +1,1 @@
+The program will use traditional C# or .NET 4.0 coding standards throughout all program files, allowing for a simple and compatible standard between all files
